@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+
+<!-- Mirrored from www.prequeladventure.com/this/rufflebeds/KatiaTakeControl.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 05 Dec 2026 16:49:54 GMT -->
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=windows-1252">
+    <script>// vanquishes the white borders
+        window.RufflePlayer = window.RufflePlayer || {};
+        window.RufflePlayer.config = {
+            "scale": "noBorder",
+            "forceScale": true,
+            "wmode": "transparent",
+        };
+    </script>
+	<script src="ruffle/ruffle.js"></script>
+    <title>[S]Katia Managan: Take control of the situation</title>
+</head>
+
+<body onload="init()">
+    <div id="wrappa">
+        <h1>[S]Katia Managan: Take control of the situation</h1>
+        <div id="player-container">
+        </div>
+
+        <script>// sets volume slider to 50%
+            window.addEventListener("load", function() {
+                var ruffle = window.RufflePlayer.newest();
+                var player = ruffle.createPlayer();
+                document.getElementById("player-container").appendChild(player);
+                player.load("https://www.prequeladventure.com/this/KatiaTakeControl.swf").then(function() {
+                    var slider = player.shadowRoot.querySelector("#volume-slider");
+                    slider.value = 50;
+                    slider.dispatchEvent(new Event("input"));
+                });
+            });
+        </script>
+
+        <style>
+            html,
+            body {
+                margin: 0px;
+                padding: 0px;
+                background: black;
+                height: 100%;
+                overflow: visible;
+                font-family: courier, monospace;
+                color: #FFFFF0;
+                text-align: center;
+                touch-action: manipulation;
+                user-select: none;
+            }
+
+            h1 {
+                font-weight: bold;
+                margin: 0px;
+                flex-shrink: 0;
+            }
+
+            #wrappa {
+                display: flex;
+                flex-direction: column;
+                box-sizing: content-box;
+                width: min(100vw, 100vh);
+                position: relative;
+                margin: auto;
+                height: 100vh;
+                justify-content: center;
+            }
+
+            #player-container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex: 1;
+                min-height: 0;
+                width: 100%;
+            }
+
+            ruffle-player {
+                aspect-ratio: 1000 / 440;
+                display: block;
+                width: auto;
+                height: 100%;
+                flex-grow: 3;
+            }
+
+            @media (max-aspect-ratio: 12/10) { /* detects narrow aspect ratio and vertically align elements to top */
+                #wrappa {
+                    justify-content: flex-start;
+                    height: auto;
+                    width: 100%;
+                }
+
+                h1 {
+                    margin-top: 20px;
+                }
+            }
+             /* if it's mobile and landscape mode */
+            @media all and (orientation:landscape) and (hover: none) and (pointer: coarse) {
+                h1 {
+                    display:none;
+                    height: 0;
+                }
+				p {
+                    display:none;
+                    height: 0;
+                }
+            }
+
+            a {
+                color: white;
+            }
+
+            p {
+                flex-shrink: 0;
+                color: #c7c7c7
+            }
+        </style>
+
+        <p class="desktopoly">Right click or long press to adjust volume/settings. If the file above doesn't load, <a href="https://www.youtube.com/watch?v=8zH82jEV3Zk">watch it on Youtube</a>.
+        </p>
+
+    </div>
+
+    </div>
+
+</body>
+	<script src="ruffle/ruffle-virtual-keyboard-platformer.js"></script>
+
+
+<!-- Mirrored from www.prequeladventure.com/this/rufflebeds/KatiaTakeControl.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 05 Dec 2026 16:49:57 GMT -->
+</html>
