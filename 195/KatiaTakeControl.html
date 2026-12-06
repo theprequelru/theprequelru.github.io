@@ -28,7 +28,7 @@
                 var ruffle = window.RufflePlayer.newest();
                 var player = ruffle.createPlayer();
                 document.getElementById("player-container").appendChild(player);
-                player.load("https://www.prequeladventure.com/this/KatiaTakeControl.swf").then(function() {
+                player.load("flash/KatiaTakeControlRu.swf").then(function() {
                     var slider = player.shadowRoot.querySelector("#volume-slider");
                     slider.value = 50;
                     slider.dispatchEvent(new Event("input"));
